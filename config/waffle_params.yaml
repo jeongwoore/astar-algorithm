@@ -1,0 +1,5 @@
+# my_turtle_pkg/config/waffle_params.yaml
+/my_node_name_correctly:
+  ros__parameters:
+    max_velocity: 0.25
+    sensor_range: 3.5
